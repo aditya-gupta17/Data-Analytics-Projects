@@ -14,6 +14,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 8. [🔄 Self-Refreshing Monthly Sales Report (Excel + Power Query)](#-self-refreshing-monthly-sales-report-excel--power-query)
 9. [📊 Kitchenware Sales Dashboard (Power BI)](#-kitchenware-sales-dashboard-power-bi)
 10. [🧾 Client Brief to Delivery: Fee Receipts Cleaning (Excel)](#-client-brief-to-delivery-fee-receipts-cleaning-excel)
+11. [💸 Monthly Expense Tracker with Budget Alerts (Excel)](#-monthly-expense-tracker-with-budget-alerts-excel)
 
 ---
 
@@ -206,6 +207,22 @@ Reading a client brief · TRIM · PROPER · SUBSTITUTE · VALUE · XLOOKUP · CO
 ![Fee Receipts Checks](./Fee-Receipts-Cleaning/Checks.png)
 
 ➡️ Excel file, brief and screenshots: [Fee-Receipts-Cleaning folder](./Fee-Receipts-Cleaning)
+
+---
+
+## 💸 Monthly Expense Tracker with Budget Alerts (Excel)
+
+### 📖 Overview
+An expense tracker for a (made-up) small shop: one table of expenses with dropdowns, a monthly budget per category, and a Summary where you pick a month to see Budget vs Spent (SUMIFS), what's left, and a **red row** when a category goes over budget. Includes a chart, month-by-month totals and self-checks.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · Data validation · SUMIFS · XLOOKUP · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Expense Tracker Summary](./Expense-Tracker/Summary.png)
+
+➡️ Excel file and screenshots: [Expense-Tracker folder](./Expense-Tracker)
 
 ---
 
