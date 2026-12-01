@@ -15,6 +15,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 9. [📊 Kitchenware Sales Dashboard (Power BI)](#-kitchenware-sales-dashboard-power-bi)
 10. [🧾 Client Brief to Delivery: Fee Receipts Cleaning (Excel)](#-client-brief-to-delivery-fee-receipts-cleaning-excel)
 11. [💸 Monthly Expense Tracker with Budget Alerts (Excel)](#-monthly-expense-tracker-with-budget-alerts-excel)
+12. [🧾 Invoice Maker with Dropdowns and Self-Checks (Excel)](#-invoice-maker-with-dropdowns-and-self-checks-excel)
 
 ---
 
@@ -223,6 +224,22 @@ Excel Tables · Data validation · SUMIFS · XLOOKUP · Conditional formatting �
 ![Expense Tracker Summary](./Expense-Tracker/Summary.png)
 
 ➡️ Excel file and screenshots: [Expense-Tracker folder](./Expense-Tracker)
+
+---
+
+## 🧾 Invoice Maker with Dropdowns and Self-Checks (Excel)
+
+### 📖 Overview
+An invoice template for a (made-up) shop: pick a customer and product codes from dropdowns, type quantities, and the invoice fills in names, prices (XLOOKUP), the customer discount and totals. Empty rows stay blank, a Checks panel flags missing codes or quantities, and an Invoice Log shows invoices and total billed per customer (COUNTIFS, SUMIFS).
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · Data validation · XLOOKUP · IF · COUNTIFS · SUMIFS · Conditional formatting · Print setup · Self-checks
+
+### 🖼️ Project Preview
+![Invoice](./Invoice-Maker/Invoice.png)
+
+➡️ Excel file and screenshots: [Invoice-Maker folder](./Invoice-Maker)
 
 ---
 
