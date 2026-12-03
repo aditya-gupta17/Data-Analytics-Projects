@@ -16,6 +16,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 10. [🧾 Client Brief to Delivery: Fee Receipts Cleaning (Excel)](#-client-brief-to-delivery-fee-receipts-cleaning-excel)
 11. [💸 Monthly Expense Tracker with Budget Alerts (Excel)](#-monthly-expense-tracker-with-budget-alerts-excel)
 12. [🧾 Invoice Maker with Dropdowns and Self-Checks (Excel)](#-invoice-maker-with-dropdowns-and-self-checks-excel)
+13. [🗓️ Monthly Attendance Tracker with 75% Alerts (Excel)](#️-monthly-attendance-tracker-with-75-alerts-excel)
 
 ---
 
@@ -240,6 +241,22 @@ Excel Tables · Data validation · XLOOKUP · IF · COUNTIFS · SUMIFS · Condit
 ![Invoice](./Invoice-Maker/Invoice.png)
 
 ➡️ Excel file and screenshots: [Invoice-Maker folder](./Invoice-Maker)
+
+---
+
+## 🗓️ Monthly Attendance Tracker with 75% Alerts (Excel)
+
+### 📖 Overview
+A monthly attendance sheet for a (made-up) tuition centre: P / A / L dropdowns for each day, Sundays greyed out automatically, % present per student (COUNTIF divided by working days) and a red row when a student falls below 75%. A Summary sheet shows the class average, students below 75%, absences and leaves, a daily chart and self-checks (no unmarked days, no marks on Sundays).
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Data validation · COUNTIF · IF · XLOOKUP · SUMPRODUCT · Absolute references · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Attendance](./Attendance-Tracker/Attendance.png)
+
+➡️ Excel file and screenshots: [Attendance-Tracker folder](./Attendance-Tracker)
 
 ---
 
