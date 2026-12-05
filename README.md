@@ -17,6 +17,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 11. [💸 Monthly Expense Tracker with Budget Alerts (Excel)](#-monthly-expense-tracker-with-budget-alerts-excel)
 12. [🧾 Invoice Maker with Dropdowns and Self-Checks (Excel)](#-invoice-maker-with-dropdowns-and-self-checks-excel)
 13. [🗓️ Monthly Attendance Tracker with 75% Alerts (Excel)](#️-monthly-attendance-tracker-with-75-alerts-excel)
+14. [📊 Budget vs Actual Report with Year-to-Date (Excel)](#-budget-vs-actual-report-with-year-to-date-excel)
 
 ---
 
@@ -257,6 +258,22 @@ Data validation · COUNTIF · IF · XLOOKUP · SUMPRODUCT · Absolute references
 ![Attendance](./Attendance-Tracker/Attendance.png)
 
 ➡️ Excel file and screenshots: [Attendance-Tracker folder](./Attendance-Tracker)
+
+---
+
+## 📊 Budget vs Actual Report with Year-to-Date (Excel)
+
+### 📖 Overview
+A monthly budget vs actual report for a (made-up) small café: income and expenses come in as transactions, and the Report compares every line with its budget for the chosen month and for the year to date, with variance, variance % and a Favourable / Unfavourable result (more income is good, more spending is bad). Totals show net profit and margin, a profit-by-month chart shows where the year went off track, and self-checks confirm the numbers tie back to the transactions.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · SUMIFS with date ranges · EOMONTH · XLOOKUP (nested) · SUMPRODUCT · IF logic · Data validation · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Report](./Budget-vs-Actual/Report.png)
+
+➡️ Excel file and screenshots: [Budget-vs-Actual folder](./Budget-vs-Actual)
 
 ---
 
