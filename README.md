@@ -18,6 +18,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 12. [🧾 Invoice Maker with Dropdowns and Self-Checks (Excel)](#-invoice-maker-with-dropdowns-and-self-checks-excel)
 13. [🗓️ Monthly Attendance Tracker with 75% Alerts (Excel)](#️-monthly-attendance-tracker-with-75-alerts-excel)
 14. [📊 Budget vs Actual Report with Year-to-Date (Excel)](#-budget-vs-actual-report-with-year-to-date-excel)
+15. [🎓 Student Marks Report with Grades, Pass/Fail and Rank (Excel)](#-student-marks-report-with-grades-passfail-and-rank-excel)
 
 ---
 
@@ -274,6 +275,22 @@ Excel Tables · SUMIFS with date ranges · EOMONTH · XLOOKUP (nested) · SUMPRO
 ![Report](./Budget-vs-Actual/Report.png)
 
 ➡️ Excel file and screenshots: [Budget-vs-Actual folder](./Budget-vs-Actual)
+
+---
+
+## 🎓 Student Marks Report with Grades, Pass/Fail and Rank (Excel)
+
+### 📖 Overview
+A marks report for a (made-up) coaching centre: 20 students, 5 subjects. Type the marks and the sheet works out each student's total, percentage, grade (XLOOKUP on a grade table), pass/fail (a student must pass every subject, not just the average) and class rank. A Summary sheet shows the pass rate, the top 3, a subject-by-subject analysis, the grade spread and a chart, and self-checks catch blank marks, duplicate roll numbers and ties.
+*All names and marks are made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+XLOOKUP with approximate match · COUNTIF · IF · RANK.EQ · LARGE · AVERAGE / MAX / MIN · Data validation · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Marks](./Student-Marks-Report/Marks.png)
+
+➡️ Excel file and screenshots: [Student-Marks-Report folder](./Student-Marks-Report)
 
 ---
 
