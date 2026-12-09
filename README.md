@@ -19,6 +19,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 13. [🗓️ Monthly Attendance Tracker with 75% Alerts (Excel)](#️-monthly-attendance-tracker-with-75-alerts-excel)
 14. [📊 Budget vs Actual Report with Year-to-Date (Excel)](#-budget-vs-actual-report-with-year-to-date-excel)
 15. [🎓 Student Marks Report with Grades, Pass/Fail and Rank (Excel)](#-student-marks-report-with-grades-passfail-and-rank-excel)
+16. [💵 Petty Cash Book with Running Balance and Cash Count (Excel)](#-petty-cash-book-with-running-balance-and-cash-count-excel)
 
 ---
 
@@ -291,6 +292,22 @@ XLOOKUP with approximate match · COUNTIF · IF · RANK.EQ · LARGE · AVERAGE /
 ![Marks](./Student-Marks-Report/Marks.png)
 
 ➡️ Excel file and screenshots: [Student-Marks-Report folder](./Student-Marks-Report)
+
+---
+
+## 💵 Petty Cash Book with Running Balance and Cash Count (Excel)
+
+### 📖 Overview
+A petty cash book for a (made-up) small office: every voucher is one row in an Excel table, with a running balance that turns amber when cash runs low. A Summary sheet shows each month's opening balance, top-ups, spending by category and closing balance, and a cash-count box checks that the cash in the box matches the book. Seven self-checks catch unknown categories, missing amounts and duplicate vouchers.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · Running balance with an expanding range · SUMIFS / COUNTIFS with date ranges · EOMONTH · Data validation · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Cash Book](./Petty-Cash-Book/CashBook.png)
+
+➡️ Excel file and screenshots: [Petty-Cash-Book folder](./Petty-Cash-Book)
 
 ---
 
