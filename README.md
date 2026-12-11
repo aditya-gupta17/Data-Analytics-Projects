@@ -20,6 +20,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 14. [📊 Budget vs Actual Report with Year-to-Date (Excel)](#-budget-vs-actual-report-with-year-to-date-excel)
 15. [🎓 Student Marks Report with Grades, Pass/Fail and Rank (Excel)](#-student-marks-report-with-grades-passfail-and-rank-excel)
 16. [💵 Petty Cash Book with Running Balance and Cash Count (Excel)](#-petty-cash-book-with-running-balance-and-cash-count-excel)
+17. [🏢 Society Maintenance-Dues Tracker with UTR Matching (Excel)](#-society-maintenance-dues-tracker-with-utr-matching-excel)
 
 ---
 
@@ -308,6 +309,22 @@ Excel Tables · Running balance with an expanding range · SUMIFS / COUNTIFS wit
 ![Cash Book](./Petty-Cash-Book/CashBook.png)
 
 ➡️ Excel file and screenshots: [Petty-Cash-Book folder](./Petty-Cash-Book)
+
+---
+
+## 🏢 Society Maintenance-Dues Tracker with UTR Matching (Excel)
+
+### 📖 Overview
+A maintenance-dues tracker for a (made-up) 24-flat housing society. Owners send payment screenshots; the bank statement shows what actually arrived. The workbook matches the two by UTR number, counts only money that reached the bank as paid, shows each flat's due, paid and pending amounts, builds a reminder list by itself, and lists every mismatch to follow up (unclaimed credits, wrong amounts, screenshots not in the bank, a UTR claimed by two flats).
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · XLOOKUP · SUMIFS · COUNTIF matching and duplicate checks · FILTER / SORTBY / LET · Data validation · Conditional formatting · Charts · Self-checks · Reconciliation logic
+
+### 🖼️ Project Preview
+![Summary](./Society-Dues-Tracker/Summary.png)
+
+➡️ Excel file and screenshots: [Society-Dues-Tracker folder](./Society-Dues-Tracker)
 
 ---
 
