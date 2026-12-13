@@ -21,6 +21,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 15. [🎓 Student Marks Report with Grades, Pass/Fail and Rank (Excel)](#-student-marks-report-with-grades-passfail-and-rank-excel)
 16. [💵 Petty Cash Book with Running Balance and Cash Count (Excel)](#-petty-cash-book-with-running-balance-and-cash-count-excel)
 17. [🏢 Society Maintenance-Dues Tracker with UTR Matching (Excel)](#-society-maintenance-dues-tracker-with-utr-matching-excel)
+18. [📅 Staff Leave Tracker with Balances, Clash Check and Calendar (Excel)](#-staff-leave-tracker-with-balances-clash-check-and-calendar-excel)
 
 ---
 
@@ -325,6 +326,22 @@ Excel Tables · XLOOKUP · SUMIFS · COUNTIF matching and duplicate checks · FI
 ![Summary](./Society-Dues-Tracker/Summary.png)
 
 ➡️ Excel file and screenshots: [Society-Dues-Tracker folder](./Society-Dues-Tracker)
+
+---
+
+## 📅 Staff Leave Tracker with Balances, Clash Check and Calendar (Excel)
+
+### 📖 Overview
+A leave tracker for a (made-up) 12-person company. Each leave request is one row; the workbook counts only working days (Sundays and holidays skipped with NETWORKDAYS.INTL), keeps each person's casual, sick and earned leave balance, flags requests that overlap, go over balance, have reversed dates or fall on a holiday, warns about team clashes, and shows a month calendar of who is off.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · NETWORKDAYS.INTL · SUMIFS / COUNTIFS with date ranges · XLOOKUP · FILTER / SEQUENCE · Named ranges · Data validation · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Staff-Leave-Tracker/Summary.png)
+
+➡️ Excel file and screenshots: [Staff-Leave-Tracker folder](./Staff-Leave-Tracker)
 
 ---
 
