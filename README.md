@@ -22,6 +22,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 16. [💵 Petty Cash Book with Running Balance and Cash Count (Excel)](#-petty-cash-book-with-running-balance-and-cash-count-excel)
 17. [🏢 Society Maintenance-Dues Tracker with UTR Matching (Excel)](#-society-maintenance-dues-tracker-with-utr-matching-excel)
 18. [📅 Staff Leave Tracker with Balances, Clash Check and Calendar (Excel)](#-staff-leave-tracker-with-balances-clash-check-and-calendar-excel)
+19. [📦 Stock Reorder Sheet with Supplier Order List (Excel)](#-stock-reorder-sheet-with-supplier-order-list-excel)
 
 ---
 
@@ -342,6 +343,22 @@ Excel Tables · NETWORKDAYS.INTL · SUMIFS / COUNTIFS with date ranges · XLOOKU
 ![Summary](./Staff-Leave-Tracker/Summary.png)
 
 ➡️ Excel file and screenshots: [Staff-Leave-Tracker folder](./Staff-Leave-Tracker)
+
+---
+
+## 📦 Stock Reorder Sheet with Supplier Order List (Excel)
+
+### 📖 Overview
+A stock sheet for a (made-up) grocery shop with 20 products from 4 suppliers. Purchases and daily sales go in; the workbook works out the stock left for each product (`SUMIFS`), how many days it will last, which products need ordering, and builds an order list grouped by supplier, most urgent first.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · SUMIFS · XLOOKUP · FILTER / SORTBY / LET · Data validation · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Stock-Reorder-Sheet/Summary.png)
+
+➡️ Excel file and screenshots: [Stock-Reorder-Sheet folder](./Stock-Reorder-Sheet)
 
 ---
 
