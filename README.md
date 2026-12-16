@@ -23,6 +23,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 17. [🏢 Society Maintenance-Dues Tracker with UTR Matching (Excel)](#-society-maintenance-dues-tracker-with-utr-matching-excel)
 18. [📅 Staff Leave Tracker with Balances, Clash Check and Calendar (Excel)](#-staff-leave-tracker-with-balances-clash-check-and-calendar-excel)
 19. [📦 Stock Reorder Sheet with Supplier Order List (Excel)](#-stock-reorder-sheet-with-supplier-order-list-excel)
+20. [🩺 Clinic Appointment & Revenue Dashboard with Month Picker (Excel)](#-clinic-appointment--revenue-dashboard-with-month-picker-excel)
 
 ---
 
@@ -359,6 +360,22 @@ Excel Tables · SUMIFS · XLOOKUP · FILTER / SORTBY / LET · Data validation ·
 ![Summary](./Stock-Reorder-Sheet/Summary.png)
 
 ➡️ Excel file and screenshots: [Stock-Reorder-Sheet folder](./Stock-Reorder-Sheet)
+
+---
+
+## 🩺 Clinic Appointment & Revenue Dashboard with Month Picker (Excel)
+
+### 📖 Overview
+A monthly dashboard for a (made-up) 3-doctor clinic. Pick a month and see it against the month before (▲ / ▼): bookings, visits, no-show rate, revenue by doctor, service and payment mode, a busy-hours heatmap, and lists of no-show patients to call back and rows to fix.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · XLOOKUP · SUMIFS / COUNTIFS with a month picker · Month-on-month comparison · FILTER / SORTBY / LET · Colour-scale heatmap · Data validation · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Dashboard](./Clinic-Appointment-Dashboard/Dashboard.png)
+
+➡️ Excel file and screenshots: [Clinic-Appointment-Dashboard folder](./Clinic-Appointment-Dashboard)
 
 ---
 
