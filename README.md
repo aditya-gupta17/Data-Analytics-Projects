@@ -25,6 +25,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 19. [📦 Stock Reorder Sheet with Supplier Order List (Excel)](#-stock-reorder-sheet-with-supplier-order-list-excel)
 20. [🩺 Clinic Appointment & Revenue Dashboard with Month Picker (Excel)](#-clinic-appointment--revenue-dashboard-with-month-picker-excel)
 21. [🏦 Bank Statement to Monthly Expense Report with Power Query (Excel)](#-bank-statement-to-monthly-expense-report-with-power-query-excel)
+22. [📊 Bank Statement Report in Power BI (Power Query + DAX)](#-bank-statement-report-in-power-bi-power-query--dax)
 
 ---
 
@@ -393,6 +394,22 @@ Power Query (From Folder, custom function, de-duplication, group-by, keyword rul
 ![Report](./Bank-Statement-Report/Report.png)
 
 ➡️ Excel file, sample statements and screenshots: [Bank-Statement-Report folder](./Bank-Statement-Report)
+
+---
+
+## 📊 Bank Statement Report in Power BI (Power Query + DAX)
+
+### 📖 Overview
+The same messy bank-statement CSVs as project 21, rebuilt in Power BI Desktop. Power Query reads every statement in a folder, cleans the text amounts and dates, removes rows repeated in overlapping downloads and gives each row a category from an editable rules file. A star-schema model (Transactions → Calendar) and DAX measures drive a month slicer, money in / out / net, change vs last month, spend by category, top payees, rows to review and a page that proves every statement ties to the bank's closing balance. The numbers match the Excel version exactly.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Power BI Desktop · Power Query (folder import, parameters, custom function, de-duplication, keyword rules) · Data modelling (star schema, date table) · DAX (CALCULATE, PREVIOUSMONTH, DIVIDE, REMOVEFILTERS, VAR) · Report design · Reconciliation checks
+
+### 🖼️ Project Preview
+![Report](./Power-BI-Bank-Statement-Report/Report.png)
+
+➡️ .pbix file, rules and screenshots: [Power-BI-Bank-Statement-Report folder](./Power-BI-Bank-Statement-Report)
 
 ---
 
