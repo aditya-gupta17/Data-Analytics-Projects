@@ -24,6 +24,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 18. [📅 Staff Leave Tracker with Balances, Clash Check and Calendar (Excel)](#-staff-leave-tracker-with-balances-clash-check-and-calendar-excel)
 19. [📦 Stock Reorder Sheet with Supplier Order List (Excel)](#-stock-reorder-sheet-with-supplier-order-list-excel)
 20. [🩺 Clinic Appointment & Revenue Dashboard with Month Picker (Excel)](#-clinic-appointment--revenue-dashboard-with-month-picker-excel)
+21. [🏦 Bank Statement to Monthly Expense Report with Power Query (Excel)](#-bank-statement-to-monthly-expense-report-with-power-query-excel)
 
 ---
 
@@ -376,6 +377,22 @@ Excel Tables · XLOOKUP · SUMIFS / COUNTIFS with a month picker · Month-on-mon
 ![Dashboard](./Clinic-Appointment-Dashboard/Dashboard.png)
 
 ➡️ Excel file and screenshots: [Clinic-Appointment-Dashboard folder](./Clinic-Appointment-Dashboard)
+
+---
+
+## 🏦 Bank Statement to Monthly Expense Report with Power Query (Excel)
+
+### 📖 Overview
+A (made-up) shop owner saves each month's bank statement CSV in a folder and clicks Refresh All. Power Query skips the bank's header and TOTAL lines, turns text amounts and dates into numbers, removes rows repeated in overlapping downloads, pulls out the payee and payment mode, and gives every row a category from a rules table the owner can edit. A report with a month picker shows money in, money out, spend by category and top payees vs last month, a list of rows to review, and checks that every statement ties to the bank's closing balance.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Power Query (From Folder, custom function, de-duplication, group-by, keyword rules) · Excel Tables · SUMIFS / COUNTIFS · FILTER / SORTBY / UNIQUE / LET · Month picker · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Report](./Bank-Statement-Report/Report.png)
+
+➡️ Excel file, sample statements and screenshots: [Bank-Statement-Report folder](./Bank-Statement-Report)
 
 ---
 
