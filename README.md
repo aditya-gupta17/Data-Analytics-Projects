@@ -26,6 +26,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 20. [🩺 Clinic Appointment & Revenue Dashboard with Month Picker (Excel)](#-clinic-appointment--revenue-dashboard-with-month-picker-excel)
 21. [🏦 Bank Statement to Monthly Expense Report with Power Query (Excel)](#-bank-statement-to-monthly-expense-report-with-power-query-excel)
 22. [📊 Bank Statement Report in Power BI (Power Query + DAX)](#-bank-statement-report-in-power-bi-power-query--dax)
+23. [🧾 Receivables Ageing Tracker: who owes us, and for how long (Excel)](#-receivables-ageing-tracker-who-owes-us-and-for-how-long-excel)
 
 ---
 
@@ -410,6 +411,22 @@ Power BI Desktop · Power Query (folder import, parameters, custom function, de-
 ![Report](./Power-BI-Bank-Statement-Report/Report.png)
 
 ➡️ .pbix file, rules and screenshots: [Power-BI-Bank-Statement-Report folder](./Power-BI-Bank-Statement-Report)
+
+---
+
+## 🧾 Receivables Ageing Tracker: who owes us, and for how long (Excel)
+
+### 📖 Overview
+A customer dues tracker for a made-up hardware distributor that sells on credit to 15 shops. Invoices and receipts are typed in; the workbook works out what each invoice still owes, how many days it is overdue and its age bucket (Not due · 1-30 · 31-60 · 61-90 · 90+ days) as of any report date. It ranks customers by balance with a credit-limit flag, lists who to call first, flags receipts that quote the wrong customer's invoice, and builds a ready-to-send payment reminder for any customer.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · XLOOKUP · SUMIFS / COUNTIFS / MAXIFS with a report date · Ageing buckets · FILTER / SORTBY / CHOOSE / LET / SEQUENCE · Spilled ranges · Text built with TEXT and LET · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Receivables-Ageing-Tracker/Summary.png)
+
+➡️ Excel file and screenshots: [Receivables-Ageing-Tracker folder](./Receivables-Ageing-Tracker)
 
 ---
 
