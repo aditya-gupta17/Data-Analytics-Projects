@@ -28,6 +28,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 22. [📊 Bank Statement Report in Power BI (Power Query + DAX)](#-bank-statement-report-in-power-bi-power-query--dax)
 23. [🧾 Receivables Ageing Tracker: who owes us, and for how long (Excel)](#-receivables-ageing-tracker-who-owes-us-and-for-how-long-excel)
 24. [🎯 Sales Target vs Achievement MIS with Incentive Slabs (Excel)](#-sales-target-vs-achievement-mis-with-incentive-slabs-excel)
+25. [🧾 Supplier Invoice Check: PO vs Goods Received vs Invoice (Excel)](#-supplier-invoice-check-po-vs-goods-received-vs-invoice-excel)
 
 ---
 
@@ -444,6 +445,22 @@ Excel Tables · SUMIFS / COUNTIFS · XLOOKUP (approximate match for slabs) · FI
 ![MIS](./Sales-Target-MIS/MIS.png)
 
 ➡️ Excel file and screenshots: [Sales-Target-MIS folder](./Sales-Target-MIS)
+
+---
+
+## 🧾 Supplier Invoice Check: PO vs Goods Received vs Invoice (Excel)
+
+### 📖 Overview
+A three-way match for a made-up snack maker buying from 6 suppliers. Every supplier invoice line is checked against the purchase order (ordered? at what rate?) and the goods received note (arrived? how many accepted?). Invoices that pass go on a payment list for the chosen run date; the rest are held with the reason and what to do: duplicate invoice, no matching PO, goods not received, billed more than received, price above PO. In the demo it catches ₹1,42,330 of overbilling, and 6 checks prove every rupee is either paid, ready or on hold.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · SUMIFS / COUNTIFS (running totals) · XLOOKUP · SWITCH · FILTER / SORTBY / SEQUENCE / LET · Spilled ranges · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Purchase-Invoice-Match/Summary.png)
+
+➡️ Excel file and screenshots: [Purchase-Invoice-Match folder](./Purchase-Invoice-Match)
 
 ---
 
