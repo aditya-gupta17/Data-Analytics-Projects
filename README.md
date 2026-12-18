@@ -27,6 +27,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 21. [🏦 Bank Statement to Monthly Expense Report with Power Query (Excel)](#-bank-statement-to-monthly-expense-report-with-power-query-excel)
 22. [📊 Bank Statement Report in Power BI (Power Query + DAX)](#-bank-statement-report-in-power-bi-power-query--dax)
 23. [🧾 Receivables Ageing Tracker: who owes us, and for how long (Excel)](#-receivables-ageing-tracker-who-owes-us-and-for-how-long-excel)
+24. [🎯 Sales Target vs Achievement MIS with Incentive Slabs (Excel)](#-sales-target-vs-achievement-mis-with-incentive-slabs-excel)
 
 ---
 
@@ -427,6 +428,22 @@ Excel Tables · XLOOKUP · SUMIFS / COUNTIFS / MAXIFS with a report date · Agei
 ![Summary](./Receivables-Ageing-Tracker/Summary.png)
 
 ➡️ Excel file and screenshots: [Receivables-Ageing-Tracker folder](./Receivables-Ageing-Tracker)
+
+---
+
+## 🎯 Sales Target vs Achievement MIS with Incentive Slabs (Excel)
+
+### 📖 Overview
+A monthly sales MIS for a made-up appliance distributor with 12 salespeople in 3 regions. Pick a month to see each salesperson's net sales (after returns) against target, achievement %, last month's %, the incentive slab reached and the incentive earned, plus a region summary. A "Not assigned" line catches sales typed with a wrong name, and a data-problems list (duplicate invoices, unknown names, returns with no invoice, new joiners with no target) shows what to fix before incentives are paid.
+*All data and the incentive policy are made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · SUMIFS / COUNTIFS · XLOOKUP (approximate match for slabs) · FILTER / SORTBY / SEQUENCE / LET · Spilled ranges · Month-on-month comparison · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![MIS](./Sales-Target-MIS/MIS.png)
+
+➡️ Excel file and screenshots: [Sales-Target-MIS folder](./Sales-Target-MIS)
 
 ---
 
