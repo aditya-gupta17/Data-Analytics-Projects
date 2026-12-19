@@ -29,6 +29,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 23. [🧾 Receivables Ageing Tracker: who owes us, and for how long (Excel)](#-receivables-ageing-tracker-who-owes-us-and-for-how-long-excel)
 24. [🎯 Sales Target vs Achievement MIS with Incentive Slabs (Excel)](#-sales-target-vs-achievement-mis-with-incentive-slabs-excel)
 25. [🧾 Supplier Invoice Check: PO vs Goods Received vs Invoice (Excel)](#-supplier-invoice-check-po-vs-goods-received-vs-invoice-excel)
+26. [💰 13-Week Cash Flow Forecast with Scenarios (Excel)](#-13-week-cash-flow-forecast-with-scenarios-excel)
 
 ---
 
@@ -461,6 +462,22 @@ Excel Tables · SUMIFS / COUNTIFS (running totals) · XLOOKUP · SWITCH · FILTE
 ![Summary](./Purchase-Invoice-Match/Summary.png)
 
 ➡️ Excel file and screenshots: [Purchase-Invoice-Match folder](./Purchase-Invoice-Match)
+
+---
+
+## 💰 13-Week Cash Flow Forecast with Scenarios (Excel)
+
+### 📖 Overview
+A week-by-week bank balance forecast for the next 13 weeks for a made-up packaging factory. Customer invoices are expected on each customer's usual paying timing; supplier bills, planned purchases, salaries, rent, the loan EMI and one-offs are placed in the right week. Each week shows the closing balance against a safety buffer, a scenario picker shows what happens if customers pay late, and an Excel what-if data table compares all three scenarios side by side. In the demo the base case ends at ₹15.5 lakh but one January week dips below the buffer; if customers pay 15 days later, the account goes overdrawn by ₹6 lakh. 7 checks prove every invoice and bill is in the forecast or listed with a reason.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · Named inputs · XLOOKUP · SUMIFS / COUNTIFS · LET with array maths · FILTER / SORTBY / SEQUENCE · What-if data table · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Cash-Flow-Forecast/Summary.png)
+
+➡️ Excel file and screenshots: [Cash-Flow-Forecast folder](./Cash-Flow-Forecast)
 
 ---
 
