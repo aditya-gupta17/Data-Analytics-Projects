@@ -20,7 +20,7 @@ Save each statement CSV in one folder → **Data > Refresh All**. Power Query do
 | **Raw** | Reads every CSV in the folder, skips the bank header lines, keeps the file name and line number |
 | **Parsed** | Removes blank, TOTAL and footer lines; turns text amounts and `dd/mm/yyyy` dates into real numbers and dates |
 | **StatementCheck** | For each file: opening balance + money in − money out must equal the closing balance the bank printed |
-| **Transactions** | Removes the overlap rows (same Ref No), pulls out the payee and payment mode (UPI, NEFT, IMPS, card, ATM…), and gives each row a category from a **rules table the owner can edit** |
+| **Transactions** | Removes the overlap rows (same Ref No, date, amounts **and running balance**, so two genuine same-day, same-amount payments are never merged), pulls out the payee and payment mode (UPI, NEFT, IMPS, card, ATM…), and gives each row a category from a **rules table the owner can edit** |
 
 The **Report** sheet (formulas) has a month picker and compares the month with the one before it:
 - Money in, money out, net, number of transactions, rows to review (▲ ▼ changes)
@@ -46,6 +46,7 @@ The **Report** sheet (formulas) has a month picker and compares the month with t
 | Add rules `MOHAN DAS` → Staff advance, `BRIGHT LED` → Stock purchase + Refresh | Review list drops to 1 row |
 | Edit one October deposit so the file no longer ties | Statement check shows **CHECK** for that file |
 | Pick October (no September data) | Change column shows "-", checks OK |
+| Two genuine same-day, same-vendor, same-amount payments (different Ref No) + two same-day ₹1,200 cash deposits with **no** Ref No, and the November file saved twice (added 22 Dec, from a LinkedIn question) | All 4 kept, the repeated file's copies removed. Before the fix the no-Ref-No pair was merged into 1, so the repeat check now also compares the running balance |
 
 ## 💡 Skills
 Power Query (From Folder, custom function per file, skip header rows, text-to-number with culture, de-duplication, group-by, keyword rules lookup) · Excel Tables · SUMIFS / COUNTIFS · FILTER / SORTBY / UNIQUE / LET · Month picker with data validation · Conditional formatting · Charts with dynamic ranges · Self-checks
