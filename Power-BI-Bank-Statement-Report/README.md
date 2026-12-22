@@ -8,7 +8,7 @@ The same messy bank-statement CSVs as the [Excel version](../Bank-Statement-Repo
 **Power Query** (same cleaning as the Excel version):
 - `DataFolder` parameter → reads every CSV in `statements\`, skips the bank header lines, keeps file name and line number
 - Removes blank, TOTAL and footer lines; turns `"2,64,469.00"` text and `dd/mm/yyyy` dates into numbers and dates
-- Removes rows repeated in overlapping downloads (same Ref No, date and amount)
+- Removes rows repeated in overlapping downloads (same Ref No, date, amount and running balance; the balance keeps two genuine same-day, same-amount payments apart even when the bank leaves the Ref No blank)
 - Pulls out payee and payment mode from the narration; gives each row a category from `rules.csv` (keyword → category, editable)
 - `StatementCheck` table: per file, opening + money in − money out vs the closing balance the bank printed
 
