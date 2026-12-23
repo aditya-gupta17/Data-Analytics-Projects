@@ -20,7 +20,7 @@ Save each statement CSV in one folder → **Data > Refresh All**. Power Query do
 | **Raw** | Reads every CSV in the folder, skips the bank header lines, keeps the file name and line number |
 | **Parsed** | Removes blank, TOTAL and footer lines; turns text amounts and `dd/mm/yyyy` dates into real numbers and dates |
 | **StatementCheck** | For each file: opening balance + money in − money out must equal the closing balance the bank printed |
-| **Transactions** | Removes the overlap rows (same Ref No, date, amounts **and running balance**, so two genuine same-day, same-amount payments are never merged), pulls out the payee and payment mode (UPI, NEFT, IMPS, card, ATM…), and gives each row a category from a **rules table the owner can edit** |
+| **Transactions** | Removes the overlap rows (same Ref No, date, amounts **and running balance**, so two genuine same-day, same-amount payments stay separate. One exception to check by eye: with **no** Ref No, if the same amount also goes out in between, the balance can match again), pulls out the payee and payment mode (UPI, NEFT, IMPS, card, ATM…), and gives each row a category from a **rules table the owner can edit** |
 
 The **Report** sheet (formulas) has a month picker and compares the month with the one before it:
 - Money in, money out, net, number of transactions, rows to review (▲ ▼ changes)
