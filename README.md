@@ -31,6 +31,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 25. [🧾 Supplier Invoice Check: PO vs Goods Received vs Invoice (Excel)](#-supplier-invoice-check-po-vs-goods-received-vs-invoice-excel)
 26. [💰 13-Week Cash Flow Forecast with Scenarios (Excel)](#-13-week-cash-flow-forecast-with-scenarios-excel)
 27. [🌾 Farm Books: Bank Records to Profit & Loss and a 12-Month Plan (Excel)](#-farm-books-bank-records-to-profit--loss-and-a-12-month-plan-excel)
+28. [📄 PDF Bank Statements to Excel: Two Years, Sorted and Checked (Power Query)](#-pdf-bank-statements-to-excel-two-years-sorted-and-checked-power-query)
 
 ---
 
@@ -495,6 +496,22 @@ Excel Tables · SUMIFS / COUNTIFS · XLOOKUP · LET · FILTER / SORTBY / SEQUENC
 ![Summary](./Farm-Books-Profit-and-Loss/Summary.png)
 
 ➡️ Excel file and screenshots: [Farm-Books-Profit-and-Loss folder](./Farm-Books-Profit-and-Loss)
+
+---
+
+## 📄 PDF Bank Statements to Excel: Two Years, Sorted and Checked (Power Query)
+
+### 📖 Overview
+A folder of 49 made-up PDF statements (a checking account and a business card, 2023 and 2024) becomes one clean table of 894 transactions and a two-year income and cost report. Each statement is proved: opening + in - out = closing, the lines match the printed totals, and each one starts where the last one ended. That is how the workbook finds a missing card statement and works out that about $840.94 of purchases are on it. Keyword rules give every line a category, regular payments and price changes are found from the pattern, and unclear payments go on a question list for the owner. A scanned statement is flagged, because it has no text to read.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Power Query (PDF and folder import, custom M functions) · Data cleaning · Bank reconciliation · XLOOKUP / SEARCH rules · LET · FILTER / UNIQUE / SORTBY · SUMIFS / COUNTIFS · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./PDF-Statements-to-Excel/Summary.png)
+
+➡️ Excel file, sample PDFs and screenshots: [PDF-Statements-to-Excel folder](./PDF-Statements-to-Excel)
 
 ---
 
