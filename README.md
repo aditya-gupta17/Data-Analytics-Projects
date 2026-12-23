@@ -32,6 +32,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 26. [💰 13-Week Cash Flow Forecast with Scenarios (Excel)](#-13-week-cash-flow-forecast-with-scenarios-excel)
 27. [🌾 Farm Books: Bank Records to Profit & Loss and a 12-Month Plan (Excel)](#-farm-books-bank-records-to-profit--loss-and-a-12-month-plan-excel)
 28. [📄 PDF Bank Statements to Excel: Two Years, Sorted and Checked (Power Query)](#-pdf-bank-statements-to-excel-two-years-sorted-and-checked-power-query)
+29. [🔧 Weekly Profit Report for a Repair Business, by Job and by Technician (Excel)](#-weekly-profit-report-for-a-repair-business-by-job-and-by-technician-excel)
 
 ---
 
@@ -512,6 +513,22 @@ Power Query (PDF and folder import, custom M functions) · Data cleaning · Bank
 ![Summary](./PDF-Statements-to-Excel/Summary.png)
 
 ➡️ Excel file, sample PDFs and screenshots: [PDF-Statements-to-Excel folder](./PDF-Statements-to-Excel)
+
+---
+
+## 🔧 Weekly Profit Report for a Repair Business, by Job and by Technician (Excel)
+
+### 📖 Overview
+Did we make money last week, and who made it? One page answers it for a made-up appliance repair company with 3 technicians. Every job gets its own profit (what the customer paid - technician pay - parts - card fee), and a free return visit counts against the technician who did the first job. The report shows why the profit changed from the week before, how many jobs were needed to break even, and profit per hour for each technician. In the example, the technician who sells the most earns the least per hour. Missing parts bills, wrong names, wrong job numbers, double payments and unpaid jobs go on a To fix list, and the week is marked "Not final" while one of them can change the profit.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Job costing · Weekly P&L · Break-even · Excel Tables · XLOOKUP · SUMIFS / COUNTIFS · LET · FILTER / SORT / SORTBY · Charts · Self-checks
+
+### 🖼️ Project Preview
+![This week](./Repair-Weekly-Profit/This-week.png)
+
+➡️ Excel file and screenshots: [Repair-Weekly-Profit folder](./Repair-Weekly-Profit)
 
 ---
 
