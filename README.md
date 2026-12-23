@@ -30,6 +30,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 24. [🎯 Sales Target vs Achievement MIS with Incentive Slabs (Excel)](#-sales-target-vs-achievement-mis-with-incentive-slabs-excel)
 25. [🧾 Supplier Invoice Check: PO vs Goods Received vs Invoice (Excel)](#-supplier-invoice-check-po-vs-goods-received-vs-invoice-excel)
 26. [💰 13-Week Cash Flow Forecast with Scenarios (Excel)](#-13-week-cash-flow-forecast-with-scenarios-excel)
+27. [🌾 Farm Books: Bank Records to Profit & Loss and a 12-Month Plan (Excel)](#-farm-books-bank-records-to-profit--loss-and-a-12-month-plan-excel)
 
 ---
 
@@ -478,6 +479,22 @@ Excel Tables · Named inputs · XLOOKUP · SUMIFS / COUNTIFS · LET with array m
 ![Summary](./Cash-Flow-Forecast/Summary.png)
 
 ➡️ Excel file and screenshots: [Cash-Flow-Forecast folder](./Cash-Flow-Forecast)
+
+---
+
+## 🌾 Farm Books: Bank Records to Profit & Loss and a 12-Month Plan (Excel)
+
+### 📖 Overview
+A bookkeeping workbook for a made-up small farm (vegetables, eggs, hay). 278 bank entries become a monthly profit and loss statement, a bank reconciliation and a 12-month plan. Equipment, loan principal and the owner's own money are kept out of the profit, and a bridge explains why the bank moved differently: in the demo the farm makes $15,522 but the bank balance falls by $9,355. The plan shows the bank going below zero next May and June, because spring costs come before the sales. Entries typed twice, unclear or without a receipt go on a list for the owner, and 7 checks prove the books match the bank.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Excel Tables · SUMIFS / COUNTIFS · XLOOKUP · LET · FILTER / SORTBY / SEQUENCE · MMULT · Bank reconciliation · Profit-to-cash bridge · Conditional formatting · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Farm-Books-Profit-and-Loss/Summary.png)
+
+➡️ Excel file and screenshots: [Farm-Books-Profit-and-Loss folder](./Farm-Books-Profit-and-Loss)
 
 ---
 
