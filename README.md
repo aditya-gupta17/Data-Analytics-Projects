@@ -34,6 +34,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 28. [📄 PDF Bank Statements to Excel: Two Years, Sorted and Checked (Power Query)](#-pdf-bank-statements-to-excel-two-years-sorted-and-checked-power-query)
 29. [🔧 Weekly Profit Report for a Repair Business, by Job and by Technician (Excel)](#-weekly-profit-report-for-a-repair-business-by-job-and-by-technician-excel)
 30. [🛍️ Orders & Customers Dashboard for a Small Shop (Google Sheets)](#️-orders--customers-dashboard-for-a-small-shop-google-sheets)
+31. [🏠 Short-Term Rental Profit by Property, with Payouts Matched to the Bank (Excel)](#-short-term-rental-profit-by-property-with-payouts-matched-to-the-bank-excel)
 
 ---
 
@@ -549,6 +550,21 @@ Google Sheets · QUERY · ARRAYFORMULA · FILTER / SORT / UNIQUE · COUNTUNIQUEI
 
 ---
 
+## 🏠 Short-Term Rental Profit by Property, with Payouts Matched to the Bank (Excel)
+
+### 📖 Overview
+What did each property really make, did all the money arrive, and are we on plan? One page answers it for a made-up company with 6 flats let out by the night. One platform payout can cover several bookings, so each payout is matched to all the stays inside it and to the bank. Stays that run over two months are split by nights, and every flat gets its own profit, plan and nights needed to break even. In the example the year is only €9 below plan, but two flats are €8,382 below it together, and one payout of €944.35 never reached the bank. Unclear lines go on a question list, and the page says "Not final" until they are answered.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Payout and bank reconciliation · P&L by property · Budget vs actual · Break-even · XLOOKUP · SUMIFS / COUNTIFS · LET · FILTER / UNIQUE / SORTBY · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Summary](./Rental-Profit-by-Property/Summary.png)
+
+➡️ Excel file and screenshots: [Rental-Profit-by-Property folder](./Rental-Profit-by-Property)
+
+---
 ## 👤 Author
 **Aditya Kumar Gupta**
 📧 adityaa.guptaa17@gmail.com
