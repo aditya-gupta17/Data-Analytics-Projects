@@ -566,6 +566,6 @@ Payout and bank reconciliation · P&L by property · Budget vs actual · Break-e
 
 ---
 ## 👤 Author
-**Aditya Kumar Gupta**
-📧 adityaa.guptaa17@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/aditya-k-gupta-operations) · 🐙 [GitHub](https://github.com/aditya-gupta17)
+**Aditya Kumar Gupta**  
+Found me on Upwork or Fiverr? Please message me there.  
+🐙 [GitHub](https://github.com/aditya-gupta17)
