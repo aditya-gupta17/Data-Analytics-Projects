@@ -35,6 +35,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 29. [🔧 Weekly Profit Report for a Repair Business, by Job and by Technician (Excel)](#-weekly-profit-report-for-a-repair-business-by-job-and-by-technician-excel)
 30. [🛍️ Orders & Customers Dashboard for a Small Shop (Google Sheets)](#️-orders--customers-dashboard-for-a-small-shop-google-sheets)
 31. [🏠 Short-Term Rental Profit by Property, with Payouts Matched to the Bank (Excel)](#-short-term-rental-profit-by-property-with-payouts-matched-to-the-bank-excel)
+32. [💪 Coach Pay and Revenue Share, with Corrections and a What-If Page (Excel)](#-coach-pay-and-revenue-share-with-corrections-and-a-what-if-page-excel)
 
 ---
 
@@ -563,6 +564,22 @@ Payout and bank reconciliation · P&L by property · Budget vs actual · Break-e
 ![Summary](./Rental-Profit-by-Property/Summary.png)
 
 ➡️ Excel file and screenshots: [Rental-Profit-by-Property folder](./Rental-Profit-by-Property)
+
+---
+
+## 💪 Coach Pay and Revenue Share, with Corrections and a What-If Page (Excel)
+
+### 📖 Overview
+What do we owe each coach this month, is it right, and what would a different deal cost? The workbook answers it for a made-up fitness studio with 7 coaches. Coaches earn a share of the sessions they give, and the share goes up in steps. Every rule has a start date, so a new deal never changes an old month. If a paid month changes later, the difference goes into the next pay with the reason. In the example, one flat 45% for everybody would have cost AED 7,559 more over 6 months, and AED 132,261 of the money clients have paid is for sessions still to come. Unclear lines go on a question list, and the month says "Not final" until they are answered.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Revenue share and commission steps · Rules with start dates · Corrections for paid periods · What-if comparison · Prepaid sessions · XLOOKUP · SUMIFS / MAXIFS · LET · FILTER / SORT · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Pay run](./Coach-Pay-Revenue-Share/Pay-run.png)
+
+➡️ Excel file and screenshots: [Coach-Pay-Revenue-Share folder](./Coach-Pay-Revenue-Share)
 
 ---
 ## 👤 Author
