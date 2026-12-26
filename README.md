@@ -1,6 +1,6 @@
 # Data Analytics Projects
 
-Hands-on data analytics and visualization projects using **Power BI**, **Excel**, **PowerPoint** and **Canva**.
+Hands-on data analytics and visualization projects using **Power BI**, **Excel**, **Google Sheets**, **PowerPoint** and **Canva**.
 Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 
 ### 📌 Projects in this repository
@@ -33,6 +33,7 @@ Built by **Aditya Kumar Gupta**, MBA (Marketing) | MIS & Business Analytics
 27. [🌾 Farm Books: Bank Records to Profit & Loss and a 12-Month Plan (Excel)](#-farm-books-bank-records-to-profit--loss-and-a-12-month-plan-excel)
 28. [📄 PDF Bank Statements to Excel: Two Years, Sorted and Checked (Power Query)](#-pdf-bank-statements-to-excel-two-years-sorted-and-checked-power-query)
 29. [🔧 Weekly Profit Report for a Repair Business, by Job and by Technician (Excel)](#-weekly-profit-report-for-a-repair-business-by-job-and-by-technician-excel)
+30. [🛍️ Orders & Customers Dashboard for a Small Shop (Google Sheets)](#️-orders--customers-dashboard-for-a-small-shop-google-sheets)
 
 ---
 
@@ -529,6 +530,22 @@ Job costing · Weekly P&L · Break-even · Excel Tables · XLOOKUP · SUMIFS / C
 ![This week](./Repair-Weekly-Profit/This-week.png)
 
 ➡️ Excel file and screenshots: [Repair-Weekly-Profit folder](./Repair-Weekly-Profit)
+
+---
+
+## 🛍️ Orders & Customers Dashboard for a Small Shop (Google Sheets)
+
+### 📖 Overview
+How did the month go, who are the best customers, and which regulars have stopped buying? A Google Sheet answers these from the order list of a made-up candle and gift shop (621 order lines, 12 months, 3 channels). New orders fill in their own calculations. Pick the dates and the channel and one line compares sales with the days before. Orders typed twice, misspelt names, missing quantities and wrong dates go on a To fix list with the row number, and the page says "Not final" until they are fixed. In the example, fixing them changes "12% up" to "8% up", because two of the mistakes were in the month before.
+*All data is made up, for demonstration only.*
+
+### 💡 Skills Demonstrated
+Google Sheets · QUERY · ARRAYFORMULA · FILTER / SORT / UNIQUE · COUNTUNIQUEIFS · SPARKLINE · LET · SUMIFS · Named ranges · Charts · Self-checks
+
+### 🖼️ Project Preview
+![Dashboard](./Google-Sheets-Orders-Dashboard/Dashboard.png)
+
+➡️ File and screenshots: [Google-Sheets-Orders-Dashboard folder](./Google-Sheets-Orders-Dashboard)
 
 ---
 
